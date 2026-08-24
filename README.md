@@ -1,2 +1,2 @@
-# atividade-git-branchess
+# atividade-git-branches
 atividade
